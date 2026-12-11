@@ -11,5 +11,5 @@ This repo contains the Data Science part of the course (36 hours)
 * [Neural Networks](./SLIDES/Neural.pdf) (~4 hours)
 * [Convolutional Neural Networks](./SLIDES/Neural%20-%20Convolutional.pdf) (~2 hours)
 * [AutoEncoders](./SLIDES/Neural%20-%20Autoencoder.pdf) (~2 hours)
-* [Federated Learning](./SLIDES/FederatedL.pdf) (~4 hours)
+* [Federated Learning](./SLIDES/Federated%20Learning.pdf) (~4 ore)
 

@@ -49,6 +49,5 @@
 
 ## Advanced Topics
 
-* [LLM](./) (~4 ore)
+* [Federated Learning](./SLIDES/Federated%20Learning.pdf) (~4 ore)
 * [Transformer Tutorial](https://www.youtube.com/watch?v=bCz4OMemCcA)
-* [Federated Learning](./) (~4 ore)
